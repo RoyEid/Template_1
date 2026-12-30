@@ -12,8 +12,8 @@
 
 <p align="center">
   <a href="https://royeid.github.io/Template_1/"><img alt="Live page on GitHub Pages" src="https://img.shields.io/badge/Live_page-open-10CAB7?style=flat-square&logo=github&logoColor=white&labelColor=2C4755"></a>
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-227_lines-10CAB7?style=flat-square&logo=html5&logoColor=white&labelColor=2C4755">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-443_lines-10CAB7?style=flat-square&logo=css&logoColor=white&labelColor=2C4755">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-224_lines-10CAB7?style=flat-square&logo=html5&logoColor=white&labelColor=2C4755">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-445_lines-10CAB7?style=flat-square&logo=css&logoColor=white&labelColor=2C4755">
   <img alt="Practice project" src="https://img.shields.io/badge/type-practice_project-2C4755?style=flat-square&labelColor=2C4755">
 </p>
 
@@ -67,7 +67,7 @@ grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
 | **CSS Grid** | Features, services and portfolio cards |
 | **Flexbox** | Header, service boxes, about section, social links |
 | **Media queries** | Width of the page at 768, 992 and 1200 px, and changes for small screens |
-| **Menu without JavaScript** | The menu opens when the pointer is over the icon (`:hover`) |
+| **Menu without JavaScript** | The menu opens with the pointer (`:hover`), and with a tap or the keyboard (`:focus-within`) |
 | **Shapes from borders** | The large coloured corner in the about section |
 
 ## Project structure
@@ -94,9 +94,7 @@ Open `index.html` in a browser. There is nothing to install.
 
 ## Next steps
 
-- [ ] Make the photos smaller. The first one is 1.6 MB.
-- [ ] Add texts for the pictures (`alt`) and semantic tags such as `header` and `section`
-- [ ] Open the menu with a tap or the keyboard, not only with the pointer
+- [ ] Use semantic tags such as `header`, `main` and `section`
 
 ## Credits
 
