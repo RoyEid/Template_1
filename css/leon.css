@@ -83,7 +83,8 @@ body {
 .header .links {
   position: relative;
 }
-.header .links:hover .icon span:nth-child(2) {
+.header .links:hover .icon span:nth-child(2),
+.header .links:focus-within .icon span:nth-child(2) {
   width: 100%;
 }
 .header .links .icon {
@@ -128,7 +129,8 @@ body {
   right: 5px;
   top: -20px;
 }
-.header .links:hover ul {
+.header .links:hover ul,
+.header .links:focus-within ul {
   display: block;
 }
 .header .links ul li a {
