@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://royeid.github.io/Template_1/"><img alt="Live page on GitHub Pages" src="https://img.shields.io/badge/Live_page-open-10CAB7?style=flat-square&logo=github&logoColor=white&labelColor=2C4755"></a>
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-224_lines-10CAB7?style=flat-square&logo=html5&logoColor=white&labelColor=2C4755">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-225_lines-10CAB7?style=flat-square&logo=html5&logoColor=white&labelColor=2C4755">
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-445_lines-10CAB7?style=flat-square&logo=css&logoColor=white&labelColor=2C4755">
   <img alt="Practice project" src="https://img.shields.io/badge/type-practice_project-2C4755?style=flat-square&labelColor=2C4755">
 </p>
@@ -91,10 +91,6 @@ cd Template_1
 ```
 
 Open `index.html` in a browser. There is nothing to install.
-
-## Next steps
-
-- [ ] Use semantic tags such as `header`, `main` and `section`
 
 ## Credits
 
